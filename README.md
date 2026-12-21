@@ -1,6 +1,6 @@
-# Niramoy Frontend
+# Niramoy Web (v2)
 
-Web client for **Niramoy**, a multi-vendor online medicine marketplace. Customers browse and buy medicines; sellers manage catalog and orders; admins oversee users, taxonomy, and platform data. The UI talks to the **Niramoy Backend** REST API using **cookie-based JWT** sessions and **Google sign-in**. Checkout redirects to **Stripe** via URLs returned by the API.
+Web client (v2) for **Niramoy**, a multi-vendor online medicine marketplace. Customers browse and buy medicines; sellers manage catalog and orders; admins oversee users, taxonomy, and platform data. The UI talks to the **[niramoy-api](https://github.com/nirob357/niramoy-api)** REST API using **cookie-based JWT** sessions and **Google sign-in**. Unlike [niramoy-v1-web](https://github.com/nirob357/niramoy-v1-web), this version adds **Stripe Checkout** payment redirects, payment-status filtering, and the `/dashboard/payment/success` return route.
 
 ## Live demo
 
@@ -52,7 +52,7 @@ src/
 
 - Node.js 20+ (matches `@types/node` in the project)
 - npm
-- Running **Niramoy Backend** with CORS allowing this app’s origin and credentials (see the backend README in `Niramoy-Backend/`)
+- Running **[niramoy-api](https://github.com/nirob357/niramoy-api)** instance with CORS allowing this app's origin and credentials
 
 ## Environment variables
 
@@ -67,7 +67,8 @@ Create `.env.local` in the project root (Next.js loads it for `next dev` / `next
 ## Local setup
 
 ```bash
-cd niramoy-frontend
+git clone https://github.com/nirob357/niramoy-web.git
+cd niramoy-web
 npm install
 ```
 
